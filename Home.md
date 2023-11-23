@@ -1,0 +1,3 @@
+Trabalho como desenvolvedor a pouco mais de 2 anos, onde adquiri expriência na área de desenvolvimento FrontEnd e mobile, utilizando React e React-native(JS) e também possuo experiência com desenvolvimento backend utilizando C# .Net que é a área a qual eu mais gosto de atuar. Dentro da universidade e a partir de alguns cursos já tive contato com outras linguagens como Java e python. Além de ter trabalhado com bancos de dados como sqlServer e Postgres.
+
+Dentro da computação além do interessse por desenvolvimento também gosto das áreas de Engenharia de Software e Genrencia de projetos.
